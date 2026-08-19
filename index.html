@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Luis Rodríguez · CEPPE Media</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body {
+    font-family:'Poppins',sans-serif;
+    background:#fff;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    color:#1a1a1a;
+  }
+  .card {
+    background:#fff;
+    border-radius:24px;
+    width:100%;
+    max-width:380px;
+    padding:32px 24px 28px;
+    text-align:center;
+  }
+  .name {
+    font-size:26px;
+    font-weight:700;
+    color:#254781;
+    line-height:1.2;
+  }
+  .role {
+    font-family:'Quicksand',sans-serif;
+    font-weight:500;
+    font-size:13px;
+    color:#7a8699;
+    margin-top:4px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+  }
+  .divider {
+    height:3px;
+    width:48px;
+    background:#037a9c;
+    margin:18px auto 26px;
+    border-radius:2px;
+  }
+  .qr-block { margin-bottom:24px; }
+  .qr-label {
+    font-weight:600;
+    font-size:15px;
+    color:#254781;
+    margin-bottom:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+  }
+  .qr-label svg { width:20px; height:20px; }
+  .qr-box {
+    display:inline-block;
+    padding:16px;
+    background:#fff;
+    border:2px solid #cfd6de;
+    border-radius:16px;
+    box-shadow:0 2px 8px rgba(28,43,69,.08);
+  }
+  .qr-box canvas, .qr-box img { display:block; }
+  .caption {
+    font-family:'Quicksand',sans-serif;
+    font-weight:500;
+    font-size:14px;
+    color:#4a5568;
+    margin-top:12px;
+  }
+  .footer {
+    margin-top:8px;
+    padding-top:18px;
+    border-top:1px solid #eee;
+    font-family:'Quicksand',sans-serif;
+    font-weight:500;
+    font-size:13px;
+    color:#5a6472;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="name">Luis Rodríguez</div>
+    <div class="role">CTO · CEPPE Media</div>
+    <div class="divider"></div>
+
+    <div class="qr-block">
+      <div class="qr-label">
+        <svg viewBox="0 0 24 24" fill="#254781"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.6.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.8-.7-1.4-1.6-1.6-1.9-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.6-1.5-.9-2c-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4zM12 2a10 10 0 00-8.5 15.3L2 22l4.8-1.5A10 10 0 1012 2z"/></svg>
+        WhatsApp
+      </div>
+      <div class="qr-box"><div id="qr-wa"></div></div>
+      <div class="caption">+58 412-898-4883</div>
+    </div>
+
+    <div class="qr-block">
+      <div class="qr-label">
+        <svg viewBox="0 0 24 24" fill="#254781"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4a3.8 3.8 0 01-1.4-.9 3.8 3.8 0 01-.9-1.4c-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1a3.5 3.5 0 00-.8-1.3 3.5 3.5 0 00-1.3-.8c-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.3-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg>
+        Instagram
+      </div>
+      <div class="qr-box"><div id="qr-ig"></div></div>
+      <div class="caption">@ceppe_media</div>
+    </div>
+
+    <div class="footer">Te hacemos crecer. Crecemos contigo.</div>
+  </div>
+
+<script>
+  new QRCode(document.getElementById("qr-wa"), {
+    text: "https://wa.me/584128984883",
+    width: 180, height: 180,
+    colorDark: "#1c2b45", colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.M
+  });
+  new QRCode(document.getElementById("qr-ig"), {
+    text: "https://instagram.com/ceppe_media",
+    width: 180, height: 180,
+    colorDark: "#1c2b45", colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.M
+  });
+</script>
+</body>
+</html>
